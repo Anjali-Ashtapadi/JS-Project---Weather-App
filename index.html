@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="weatherapp.css">
+</head>
+<body>
+  <h2>Weather App</h2>
+
+  <!-- 🌤️ Input Section -->
+  <div class="input-section">
+    <input type="text" placeholder="enter city name" class="js-input-city">
+    <input type="number" placeholder="enter temperature" class="js-input-temp">
+
+    <div class="button-group">
+      <button onclick="addTemp()">Add</button>
+      <button onclick="renderaddedTemp()">Check</button>
+    </div>
+  </div>
+
+  
+  <div class="results">
+    <div class="temp"></div>
+    <div class="show-high-temp"></div>
+  </div>
+
+  <script src="weatherapp.js"></script>
+</body>
+</html>
+
